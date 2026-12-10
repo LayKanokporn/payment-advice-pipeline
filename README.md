@@ -1,5 +1,7 @@
 # payment-advice-pipeline
 
+[![CI](https://github.com/LayKanokporn/payment-advice-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/LayKanokporn/payment-advice-pipeline/actions/workflows/ci.yml) ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab?logo=python&logoColor=white) ![pytest](https://img.shields.io/badge/tested_with-pytest-0a9edc?logo=pytest&logoColor=white)
+
 Reads payment documents that were already OCR'd, decides which are safe to post
 automatically, and sends everything else to a person. Posting is exactly-once.
 
